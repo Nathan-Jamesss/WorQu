@@ -164,6 +164,7 @@ body {
 
 /* STATS */
 .stat-row { display:grid; grid-template-columns:1fr; gap:0.5rem; margin-top:1rem; }
+.stat-row-h { display:grid; grid-template-columns:repeat(3,1fr); gap:0.5rem; margin-top:1.5rem; }
 .stat { background:var(--cream); border:1px solid var(--line); padding:0.6rem; text-align:center; border-top:4px solid transparent; transition:border-color .25s,background .25s; }
 .stat:hover { border-top-color:var(--blue); background:var(--card); }
 .stat-n { font-family:'Orbitron',sans-serif; font-size:2.5rem; font-weight:700; color:var(--blue); line-height:1; text-shadow: 0 0 20px var(--blue20); }
@@ -271,7 +272,7 @@ body {
 
 @media(max-width:900px){
   .two-c{grid-template-columns:1fr;gap:3rem}
-  .three-c,.two-sm,.four-c,.rm,.flow,.usp-grid,.stat-row{grid-template-columns:1fr}
+  .three-c,.two-sm,.four-c,.rm,.flow,.usp-grid,.stat-row,.stat-row-h{grid-template-columns:1fr}
   nav{padding:1rem 1.5rem}
   .panel{padding:5rem 1.5rem 3rem 1.5rem}
   #sc{display:none}

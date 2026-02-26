@@ -201,9 +201,6 @@ export default function App() {
       const raw=Math.max(0,Math.min(1,window.scrollY/dH));
       scrollP=raw;
       if(prog) prog.style.width=(raw*100)+'%';
-      const dhud = document.getElementById('dhud');
-      if(dhud) dhud.textContent=`/ Z_DEPTH: ${Math.round(raw*RC*RS)} / PANEL: ${Math.max(0,Math.min(NP-1,Math.floor((raw-.08)/.88*NP)))+1} OF ${NP}`;
-
       const hero=document.getElementById('hero');
       if(hero) {
         if(raw<.02){
@@ -345,7 +342,6 @@ export default function App() {
       <div id="cur"></div>
       <div id="grain"></div>
       <canvas id="cv"></canvas>
-      <div id="dhud"></div>
 
       <div className="nav-arrows">
         <button id="prev-btn" className="nav-btn">←</button>
@@ -580,9 +576,9 @@ export default function App() {
                   <div className="two-c">
                     <div className="ai d4">
                       <table className="tbl">
-                        <thead><tr><th>Feature</th><th>WorQu</th><th>Upwork</th><th>Toptal</th></tr></thead>
+                        <thead><tr><th>Feature</th><th>WorQu</th><th>Upwork</th><th>Fiverr</th></tr></thead>
                         <tbody>
-                          <tr><td>Fees</td><td className="yes">~0%</td><td className="no">20%</td><td className="no">30%</td></tr>
+                          <tr><td>Fees</td><td className="yes">~0%</td><td className="no">20%</td><td className="no">20%</td></tr>
                           <tr><td>Settlement</td><td className="yes">Instant</td><td className="no">14 Days</td><td className="no">14 Days</td></tr>
                           <tr><td>Custody</td><td className="yes">Self</td><td className="no">Platform</td><td className="no">Platform</td></tr>
                           <tr><td>Reputation</td><td className="yes">Owned</td><td className="no">Rented</td><td className="no">Rented</td></tr>
@@ -595,7 +591,6 @@ export default function App() {
                         <div className="comp-cat">
                           <div className="comp-cat-label">Platform Extraction</div>
                           <div className="comp-tracks">
-                            <div className="comp-track"><div className="comp-name">Toptal</div><div className="bar-track"><div className="bar-fill comp-bar" style={{background:'var(--rust)'}} data-w="100%"></div></div><div className="comp-name">30%</div></div>
                             <div className="comp-track"><div className="comp-name">Upwork</div><div className="bar-track"><div className="bar-fill comp-bar" style={{background:'var(--rust)', opacity:0.8}} data-w="66%"></div></div><div className="comp-name">20%</div></div>
                             <div className="comp-track"><div className="comp-name">Fiverr</div><div className="bar-track"><div className="bar-fill comp-bar" style={{background:'var(--rust)', opacity:0.8}} data-w="66%"></div></div><div className="comp-name">20%</div></div>
                             <div className="comp-track"><div className="comp-name">WorQu</div><div className="bar-track"><div className="bar-fill comp-bar" style={{background:'var(--teal)'}} data-w="2%"></div></div><div className="comp-name">0%</div></div>
@@ -671,6 +666,13 @@ export default function App() {
                         <div className="card"><h3>Financial Inclusion</h3><p>No bank account required. Just a Quai wallet. Open to the unbanked.</p></div>
                         <div className="card"><h3>Censorship Resistant</h3><p>Your reputation is an NFT you own. It cannot be deleted by a platform.</p></div>
                         <div className="card"><h3>Global Parity</h3><p>Qi energy dollar standardizes value, protecting workers from local inflation.</p></div>
+                      </div>
+                      <div className="ai d6">
+                        <div className="stat-row-h">
+                          <div className="stat"><div className="stat-n" style={{color:'var(--teal)'}}>1.7B</div><div className="stat-l">Unbanked Adults Globally</div></div>
+                          <div className="stat"><div className="stat-n" style={{color:'var(--blue)'}}>100%</div><div className="stat-l">Permissionless Access</div></div>
+                          <div className="stat"><div className="stat-n" style={{color:'var(--gold)'}}>$0</div><div className="stat-l">Middleman Fees</div></div>
+                        </div>
                       </div>
                     </div>
                   </div>
